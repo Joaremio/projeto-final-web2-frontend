@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { CiSearch } from "react-icons/ci";
 
 export default function Header() {
@@ -15,8 +16,12 @@ export default function Header() {
       </div>
       <ul className="flex gap-4 font-semibold tracking-widest uppercase text-gray-300 hover:text-gray-100 transition cursor-pointer">
         <ul className="flex gap-4 font-semibold tracking-widest uppercase text-gray-300">
-          <li className={menuItem}>SIGN IN</li>
-          <li className={menuItem}>CREATE ACCOUNT</li>
+          <li className={menuItem}>
+            <Link href="/login">SIGN IN</Link>
+          </li>
+          <li className={menuItem}>
+            <Link href="/register">CREATE ACCOUNT</Link>
+          </li>
           <li className={menuItem}>HQS</li>
           <li className={menuItem}>LISTS</li>
         </ul>
